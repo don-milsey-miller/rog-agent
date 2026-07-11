@@ -1,0 +1,30 @@
+{
+  "defaultProvider": "llamacpp",
+  "defaultModel": "qwen35-9b",
+  "defaultThinkingLevel": "off",
+  "defaultProjectTrust": "never",
+  "enabledModels": [
+    "llamacpp/*"
+  ],
+  "shellPath": "C:\\Program Files\\Git\\bin\\bash.exe",
+  "compaction": {
+    "enabled": true,
+    "reserveTokens": 1024,
+    "keepRecentTokens": 6000
+  },
+  "retry": {
+    "enabled": true,
+    "maxRetries": 1,
+    "provider": {
+      "timeoutMs": 1200000,
+      "maxRetries": 0
+    }
+  },
+  "packages": [],
+  "extensions": [],
+  "skills": [],
+  "prompts": [],
+  "themes": [],
+  "lastChangelogVersion": "0.80.6",
+  "theme": "dark"
+}

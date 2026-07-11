@@ -1,0 +1,52 @@
+# Local notes
+.to-do.md
+
+# Model artifacts
+models/*.gguf
+models/*.safetensors
+models/*.bin
+models/*.pt
+models/*.pth
+models/*.onnx
+
+# Runtime/vendor binary bundles
+/runtime/
+
+# Download/cache/distribution artifacts
+/dist/cache/
+*.zip
+*.7z
+*.tar
+*.tar.gz
+*.tgz
+*.rar
+
+# Logs and generated session output
+/logs/
+*.log
+*.trace
+
+# Local databases and runtime data
+/data/
+*.sqlite
+*.sqlite3
+*.db
+*.db-shm
+*.db-wal
+
+# Python/cache noise
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# PowerShell/editor/OS noise
+*.tmp
+*.temp
+*.bak
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vscode/
+.idea/
